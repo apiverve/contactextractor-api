@@ -11,7 +11,7 @@ namespace APIVerve.API.ContactExtractor
     public class ContactExtractorQueryOptions
     {
         /// <summary>
-        /// The URL of the web page to extract contact data from
+        /// The URL of the web page to extract contact data from (a full URL or a bare domain such as example.com; https:// is assumed when no scheme is given)
         /// </summary>
         [JsonProperty("url")]
         public string Url { get; set; }
