@@ -24,7 +24,7 @@ class ValidationError(ContactextractorAPIClientError):
 class ContactextractorAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
-        "url": {"type": "string", "required": True, "format": "url"},
+        "url": {"type": "string", "required": True},
         "limit": {"type": "number", "required": False, "default": "5"}
     }
 
